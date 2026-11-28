@@ -1,5 +1,8 @@
 # commit-haiku 🎋
 
+[![test](https://github.com/AAAAyano206/commit-haiku/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/commit-haiku/actions/workflows/test.yml)
+[![haiku card](https://github.com/AAAAyano206/commit-haiku/actions/workflows/haiku-card.yml/badge.svg)](https://github.com/AAAAyano206/commit-haiku/actions/workflows/haiku-card.yml)
+
 <p align="center"><img src="haiku.svg" alt="最近一次提交写下的三行诗" width="760"></p>
 
 每次 `git commit` 之后，在你的终端里印一首 5 / 7 / 5 的三行诗。
