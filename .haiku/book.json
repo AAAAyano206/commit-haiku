@@ -1,5 +1,16 @@
 {
   "poems": {
+    "949974e4e0135dba1cf95cfe5a03aabb6a232e20": {
+      "iso": "2026-11-28 21:05:04 +0800",
+      "lines": [
+        "黄昏落下来",
+        "写下的比删的多",
+        "这首诗写完"
+      ],
+      "sha": "949974e4e0135dba1cf95cfe5a03aabb6a232e20",
+      "short": "949974e",
+      "subject": "chore: 准备 v0.1.0 发布（徽章、CHANGELOG）"
+    },
     "e890d99dba5994eafc6c012e213d54afc18c1e40": {
       "iso": "2026-11-28 20:49:17 +0800",
       "lines": [
