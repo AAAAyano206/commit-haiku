@@ -1,5 +1,7 @@
 # commit-haiku 🎋
 
+<p align="center"><img src="haiku.svg" alt="最近一次提交写下的三行诗" width="760"></p>
+
 每次 `git commit` 之后，在你的终端里印一首 5 / 7 / 5 的三行诗。
 
 诗不是随机抽的：它看一眼这次提交发生在几点、动了几个文件、加了多少删了多少、
