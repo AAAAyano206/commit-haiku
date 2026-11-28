@@ -1,4 +1,16 @@
 {
-  "poems": {},
+  "poems": {
+    "f7e7e0990b17a4fe3c745906f78a14e026ad759b": {
+      "iso": "2026-11-28 20:49:09 +0800",
+      "lines": [
+        "风从窗缝来",
+        "把测试一个个跑",
+        "森林添一棵"
+      ],
+      "sha": "f7e7e0990b17a4fe3c745906f78a14e026ad759b",
+      "short": "f7e7e09",
+      "subject": "feat: commit-haiku v0.1.0：每次提交写一首三行诗"
+    }
+  },
   "version": 1
 }
