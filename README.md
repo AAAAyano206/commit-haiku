@@ -1,6 +1,7 @@
 # commit-haiku 🎋
 
 [![test](https://github.com/AAAAyano206/commit-haiku/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/commit-haiku/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/AAAAyano206/commit-haiku?label=release&color=ff69b4)](https://github.com/AAAAyano206/commit-haiku/releases)
 [![haiku card](https://github.com/AAAAyano206/commit-haiku/actions/workflows/haiku-card.yml/badge.svg)](https://github.com/AAAAyano206/commit-haiku/actions/workflows/haiku-card.yml)
 
 <p align="center"><img src="haiku.svg" alt="最近一次提交写下的三行诗" width="760"></p>
