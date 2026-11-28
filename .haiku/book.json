@@ -33,6 +33,17 @@
       "short": "949974e",
       "subject": "chore: 准备 v0.1.0 发布（徽章、CHANGELOG）"
     },
+    "e42ba3b245a20c49c36a0bd2369cda082d394401": {
+      "iso": "2026-11-28 22:00:33 +0800",
+      "lines": [
+        "灯开到很晚",
+        "一行一行堆起来",
+        "然后关灯了"
+      ],
+      "sha": "e42ba3b245a20c49c36a0bd2369cda082d394401",
+      "short": "e42ba3b",
+      "subject": "ci: 发布前校验 tag 与 pyproject 版本一致"
+    },
     "e890d99dba5994eafc6c012e213d54afc18c1e40": {
       "iso": "2026-11-28 20:49:17 +0800",
       "lines": [
