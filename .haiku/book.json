@@ -11,6 +11,17 @@
       "short": "17fc6e4",
       "subject": "docs: 加 release 徽章"
     },
+    "7b6f761a9f46229deb9810ce7a38c1b6d0967eaa": {
+      "iso": "2026-11-28 21:57:58 +0800",
+      "lines": [
+        "灯开到很晚",
+        "写下的比删的多",
+        "就这样也好"
+      ],
+      "sha": "7b6f761a9f46229deb9810ce7a38c1b6d0967eaa",
+      "short": "7b6f761",
+      "subject": "ci: tag 触发自动发布（构建 wheel/sdist 并创建 Release）"
+    },
     "949974e4e0135dba1cf95cfe5a03aabb6a232e20": {
       "iso": "2026-11-28 21:05:04 +0800",
       "lines": [
