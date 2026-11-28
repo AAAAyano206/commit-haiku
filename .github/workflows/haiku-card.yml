@@ -1,0 +1,44 @@
+name: haiku card
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: haiku-card
+  cancel-in-progress: true
+
+jobs:
+  card:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install .
+      - name: Draw card
+        run: haiku card -o haiku.svg
+      - name: Commit if changed
+        run: |
+          git add .haiku/book.json haiku.svg
+          if git diff --cached --quiet; then
+            echo "诗卡没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update haiku card [skip ci]"
+          git push

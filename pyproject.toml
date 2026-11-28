@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "commit-haiku"
+version = "0.1.0"
+description = "每次提交，给代码留一首三行诗 🎋"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["git", "haiku", "poetry", "cli", "fun"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/commit-haiku"
+Repository = "https://github.com/AAAAyano206/commit-haiku"
+
+[project.scripts]
+haiku = "haiku.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["haiku"]
