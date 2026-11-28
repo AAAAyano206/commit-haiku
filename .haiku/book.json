@@ -33,6 +33,17 @@
       "short": "949974e",
       "subject": "chore: 准备 v0.1.0 发布（徽章、CHANGELOG）"
     },
+    "adf777d50b9d338de4cdb149a9ee87ea53ca558b": {
+      "iso": "2026-11-28 22:02:51 +0800",
+      "lines": [
+        "风从窗缝来",
+        "一行一行堆起来",
+        "就这样也好"
+      ],
+      "sha": "adf777d50b9d338de4cdb149a9ee87ea53ca558b",
+      "short": "adf777d",
+      "subject": "ci: 发布工作流支持手动重发指定 tag"
+    },
     "e42ba3b245a20c49c36a0bd2369cda082d394401": {
       "iso": "2026-11-28 22:00:33 +0800",
       "lines": [
