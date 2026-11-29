@@ -33,6 +33,17 @@
       "short": "949974e",
       "subject": "chore: 准备 v0.1.0 发布（徽章、CHANGELOG）"
     },
+    "9fbdc628c56824c260e597621aec048be84ba980": {
+      "iso": "2026-11-29 15:26:40 +0800",
+      "lines": [
+        "下午三点半",
+        "改了小小的一处",
+        "字排成了行"
+      ],
+      "sha": "9fbdc628c56824c260e597621aec048be84ba980",
+      "short": "9fbdc62",
+      "subject": "ci: README 检查改为复用 readme-check.yml@v0.1.1"
+    },
     "adf777d50b9d338de4cdb149a9ee87ea53ca558b": {
       "iso": "2026-11-28 22:02:51 +0800",
       "lines": [
