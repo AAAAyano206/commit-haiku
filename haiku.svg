@@ -4,15 +4,15 @@
 <rect width="760" height="340" fill="url(#glow)"/>
 <rect x="0.5" y="0.5" width="759" height="339" rx="16" fill="none" stroke="#e3d7c1" stroke-width="1"/>
 <text x="56" y="54" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" letter-spacing="3" fill="#a89a7f">commit-haiku</text>
-<text x="704" y="54" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" letter-spacing="1" fill="#a89a7f">2026-11-29  ·  第 10 首</text>
+<text x="704" y="54" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" letter-spacing="1" fill="#a89a7f">2026-11-29  ·  第 11 首</text>
 <line x1="56" y1="76" x2="704" y2="76" stroke="#e2d6bf" stroke-width="1"/>
-<text x="380" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">下午三点半</text>
-<text x="380" y="198" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">改了小小的一处</text>
-<text x="380" y="246" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">字排成了行</text>
+<text x="380" y="150" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">清晨五点半</text>
+<text x="380" y="198" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">往里加了新东西</text>
+<text x="380" y="246" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="30" letter-spacing="2" fill="#2b2620">这首诗写完</text>
 <g transform="rotate(-6 683 282)">
 <rect x="660" y="258" width="46" height="46" rx="7" fill="#b23a2e" opacity="0.9"/>
 <text x="683" y="291" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif" font-size="24" fill="#f9f3e6">俳</text>
 </g>
-<text x="56" y="312" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" fill="#8d8068">ci: README 检查改为复用 readme-check.yml@v0.1.1</text>
-<text x="704" y="312" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" fill="#8d8068">commit-haiku · 9fbdc62</text>
+<text x="56" y="312" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" fill="#8d8068">chore: update haiku card [skip ci]</text>
+<text x="704" y="312" text-anchor="end" font-family="SFMono-Regular, Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="12" fill="#8d8068">commit-haiku · 5ee5741</text>
 </svg>
