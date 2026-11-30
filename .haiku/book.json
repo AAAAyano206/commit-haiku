@@ -11,6 +11,17 @@
       "short": "17fc6e4",
       "subject": "docs: 加 release 徽章"
     },
+    "1e8be8c902fd02f8f093a3e9ba9ddbf0458aac9a": {
+      "iso": "2026-11-29 08:45:57 +0000",
+      "lines": [
+        "咖啡还热着",
+        "把几处都翻新了",
+        "然后关灯了"
+      ],
+      "sha": "1e8be8c902fd02f8f093a3e9ba9ddbf0458aac9a",
+      "short": "1e8be8c",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "5ee5741f7d80abc4728284eabaabede4c78703f5": {
       "iso": "2026-11-29 07:26:55 +0000",
       "lines": [
