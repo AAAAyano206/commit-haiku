@@ -99,6 +99,17 @@
       "short": "c51ee7d",
       "subject": "docs: 补充发版流程"
     },
+    "dfa3802c72e1ae1b4f97533362e26eff786b98d0": {
+      "iso": "2026-11-30 09:51:48 +0000",
+      "lines": [
+        "窗外的风停",
+        "一行一行堆起来",
+        "世界安静了"
+      ],
+      "sha": "dfa3802c72e1ae1b4f97533362e26eff786b98d0",
+      "short": "dfa3802",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "e42ba3b245a20c49c36a0bd2369cda082d394401": {
       "iso": "2026-11-28 22:00:33 +0800",
       "lines": [
