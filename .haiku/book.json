@@ -44,6 +44,17 @@
       "short": "7b6f761",
       "subject": "ci: tag 触发自动发布（构建 wheel/sdist 并创建 Release）"
     },
+    "93090da437202f2081dddb8987f89fb75c65cfdc": {
+      "iso": "2026-12-01 17:24:44 +0000",
+      "lines": [
+        "影子变短了",
+        "写下的比删的多",
+        "世界安静了"
+      ],
+      "sha": "93090da437202f2081dddb8987f89fb75c65cfdc",
+      "short": "93090da",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "949974e4e0135dba1cf95cfe5a03aabb6a232e20": {
       "iso": "2026-11-28 21:05:04 +0800",
       "lines": [
