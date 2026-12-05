@@ -110,6 +110,17 @@
       "short": "b97fa55",
       "subject": "ci: README 质量门禁（readme-doctor --min-score 75）"
     },
+    "bb7b6aaee9697cd1758453e8a3daa3c9cb685fd5": {
+      "iso": "2026-12-04 01:59:22 +0000",
+      "lines": [
+        "路灯还亮着",
+        "写下的比删的多",
+        "然后关灯了"
+      ],
+      "sha": "bb7b6aaee9697cd1758453e8a3daa3c9cb685fd5",
+      "short": "bb7b6aa",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "c51ee7d4a93593d540ac50b5ed43af4827824903": {
       "iso": "2026-11-28 22:05:37 +0800",
       "lines": [
