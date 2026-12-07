@@ -99,6 +99,17 @@
       "short": "9fbdc62",
       "subject": "ci: README 检查改为复用 readme-check.yml@v0.1.1"
     },
+    "a3063db02361b47a4db53d3c6256e3873aaf7629": {
+      "iso": "2026-12-06 08:51:35 +0000",
+      "lines": [
+        "咖啡还热着",
+        "写下的比删的多",
+        "然后关灯了"
+      ],
+      "sha": "a3063db02361b47a4db53d3c6256e3873aaf7629",
+      "short": "a3063db",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "adf777d50b9d338de4cdb149a9ee87ea53ca558b": {
       "iso": "2026-11-28 22:02:51 +0800",
       "lines": [
