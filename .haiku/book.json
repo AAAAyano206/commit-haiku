@@ -198,6 +198,17 @@
       "short": "e890d99",
       "subject": "docs: README 顶部放上诗卡"
     },
+    "ed8d55d122bffcc3e81393d07b8be79239714a23": {
+      "iso": "2026-12-08 11:52:07 +0000",
+      "lines": [
+        "窗外的风停",
+        "写下的比删的多",
+        "然后关灯了"
+      ],
+      "sha": "ed8d55d122bffcc3e81393d07b8be79239714a23",
+      "short": "ed8d55d",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "f7e7e0990b17a4fe3c745906f78a14e026ad759b": {
       "iso": "2026-11-28 20:49:09 +0800",
       "lines": [
