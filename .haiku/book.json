@@ -121,6 +121,17 @@
       "short": "949974e",
       "subject": "chore: 准备 v0.1.0 发布（徽章、CHANGELOG）"
     },
+    "9d9ea42f2b3096da8747df85ebffcf9fe1977eea": {
+      "iso": "2026-12-12 15:36:14 +0000",
+      "lines": [
+        "影子变短了",
+        "写下的比删的多",
+        "世界安静了"
+      ],
+      "sha": "9d9ea42f2b3096da8747df85ebffcf9fe1977eea",
+      "short": "9d9ea42",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "9fbdc628c56824c260e597621aec048be84ba980": {
       "iso": "2026-11-29 15:26:40 +0800",
       "lines": [
