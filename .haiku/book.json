@@ -209,6 +209,17 @@
       "short": "c51ee7d",
       "subject": "docs: 补充发版流程"
     },
+    "d409b4668da1c9677af94e35d4ba5a11d2516539": {
+      "iso": "2026-12-13 14:26:44 +0000",
+      "lines": [
+        "下午三点半",
+        "一行一行堆起来",
+        "就这样也好"
+      ],
+      "sha": "d409b4668da1c9677af94e35d4ba5a11d2516539",
+      "short": "d409b46",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "dfa3802c72e1ae1b4f97533362e26eff786b98d0": {
       "iso": "2026-11-30 09:51:48 +0000",
       "lines": [
