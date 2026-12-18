@@ -253,6 +253,17 @@
       "short": "dfa3802",
       "subject": "chore: update haiku card [skip ci]"
     },
+    "e27d234d7d886432e7859a53b44aa464be738efe": {
+      "iso": "2026-12-17 07:17:55 +0000",
+      "lines": [
+        "雾气还没散",
+        "一行一行堆起来",
+        "这首诗写完"
+      ],
+      "sha": "e27d234d7d886432e7859a53b44aa464be738efe",
+      "short": "e27d234",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "e42ba3b245a20c49c36a0bd2369cda082d394401": {
       "iso": "2026-11-28 22:00:33 +0800",
       "lines": [
