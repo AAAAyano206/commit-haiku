@@ -187,6 +187,17 @@
       "short": "adf777d",
       "subject": "ci: 发布工作流支持手动重发指定 tag"
     },
+    "b2587b60e24cb4b20c2d7033de3c0d4dbd18c755": {
+      "iso": "2026-12-18 06:34:40 +0000",
+      "lines": [
+        "鸟叫第一声",
+        "往里加了新东西",
+        "然后关灯了"
+      ],
+      "sha": "b2587b60e24cb4b20c2d7033de3c0d4dbd18c755",
+      "short": "b2587b6",
+      "subject": "chore: update haiku card [skip ci]"
+    },
     "b551082b2ccdc85a38d1debeb6dd2a9ab0931c75": {
       "iso": "2026-12-10 15:23:16 +0000",
       "lines": [
